@@ -131,6 +131,6 @@ This project is **archived** and no longer maintained. It was originally built a
 
 ## :bust_in_silhouette: Author
 
-**Jan Naftanaila** -- Media Buyer & AI Automation Specialist
+**Jan Nafta**, performance marketer and user acquisition consultant. Founder of [Digital Nafta](https://digitalnafta.com).
 
 - GitHub: [@JanNafta](https://github.com/JanNafta)
